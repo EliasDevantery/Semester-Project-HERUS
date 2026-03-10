@@ -1,0 +1,15 @@
+openalex_id,sentence_id,sentence,score,selected_solutions
+W1020514896,3,"Three impacts are analyzed,namely per capita residential housing area,domestic water consumption and the rate of air conditioner ownership per 100 urban households.",0.6000210046768188,Mobility - Shared mobility
+W1020514896,4,"We introduce a gray theory of quantitative analysis of the energy consumption of residential buildings in Chongqing,China,on the impact of carbon emission factors.",0.6361215114593506,Mobility - Low-carbon infrastructure materials 
+W112756480,0, Public acceptance is one of the fundamental prerequisites for geological CO2 storage.,0.5330842733383179,
+W112756480,1,"A very important point is to show that the technical risks of CO2 storage can be managed with the help of a proper short and long term monitoring concept, as well as appropriate mitigation technologies e.g adequate abandonment procedures for leaking wells.",0.584170401096344,
+W112756480,2,At Ketzin we tried the following approach that can be summed up on the basis:,0.4953668713569641,
+W112756480,3,"In highly populated areas like central Europe, especially in the vicinity of metropolitan areas like Berlin, underground operations are in the focus of the people living next to the site, the media, and politics.",0.5056624412536621,
+W112756480,4,To better explain the possible risks examples for leakage scenarios help the public to assess and to accept the technical risks of CO2 storage.,0.62344890832901,
+W112756480,5,"To gain acceptance, all these groups – the people in the neighbourhood, journalists, and authorities – need to be confident of the security of the planned storage operation as well as the long term security of storage.",0.5437129139900208,
+W1185684965,0, Mobile survey is one of the significant and frequently used methods in the field measurement of urban heat island (UHI).,0.568718671798706,
+W1185684965,1,"Associated with a mobile survey test of UHI carried out in Chongqing, the parameters of the mathematic model are explained, and the results are analyzed in this paper.",0.5426771640777588,
+W1185684965,2,"In order to solve the synchronously modifying problem of calculating the UHI intensity and overcome the deficiency of mobile survey data, a mathematic model was proposed by designing a round-trip mobile survey route and analyzing the method of calculating UHI intensity in detail.",0.5471329092979431,
+W1020514896,0, Carbon emissions mainly result from energy consumption.,0.682486355304718,Mobility - Shared mobility
+W1020514896,1,Carbon emissions inevitably will increase to some extent with economic expansion and rising energy consumption.,0.6412377953529358,Mobility - Switch to public transit 
+W1020514896,2,The gray prediction model established using the Chongqing carbon emission-residential building energy consumption forecast model is sufficiently accurate to achieve a measure of feasibility and applicability.,0.614111065864563,Mobility - Shared mobility

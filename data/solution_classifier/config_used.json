@@ -1,0 +1,170 @@
+{
+  "timestamp": "2026-03-05T11:58:18.211495",
+  "threshold": 0,
+  "model": "BAAI/bge-large-en-v1.5",
+  "device": "cpu",
+  "solution_seeds": {
+    "Switch to cycling and walking\u00a0": [
+      "Promoting active mobility by replacing car trips with walking and cycling. Reduces transport emissions, air pollution, and congestion while improving public health. Enabled through safe infrastructure such as bike lanes and pedestrian paths."
+    ],
+    "Highly accessible compact urban form and transit networks, and associated (AI-based) urban planning strategies": [
+      "Designing cities with dense, mixed-use development and well-integrated public transit to reduce travel distances and car dependency. AI-based planning tools optimize land use, accessibility, and routing. Supports low-carbon mobility and efficient urban services."
+    ],
+    "Uptake of battery electric vehicles and electric 2 and 3-wheelers\u00a0": [
+      "Shifting from fossil-fuel vehicles to electric cars, scooters, and motorcycles. Reduces direct emissions and improves urban air quality. Depends on charging infrastructure and renewable electricity supply."
+    ],
+    "Switch to public transit\u00a0": [
+      "Increasing the use of buses, trains, metro, tram, and other mass transit systems instead of private car travel. Lowers per-capita emissions and congestion. Requires reliable service, accessibility, and improved user experience."
+    ],
+    "Low-carbon infrastructure materials\u00a0": [
+      "Using building materials with significantly lower embodied carbon, such as low-carbon cement, low-carbon concrete, and green steel. Reduces lifecycle emissions from construction and urban development. Often enabled through cleaner production processes and material substitution."
+    ],
+    "Shared mobility": [
+      "Transport services where vehicles are shared among users, including car sharing, ride sharing, bike sharing, and scooter sharing. Reduces private vehicle ownership and increases vehicle utilization rates. Can lower overall transport emissions when replacing car trips."
+    ],
+    "Teleworking": [
+      "Working remotely rather than commuting to a physical workplace. Reduces travel demand and peak-hour congestion. Also affects household energy use and digital infrastructure requirements."
+    ],
+    "Energy-efficient lifestyle\u00a0": [
+      "Daily behaviors that reduce household energy use, such as lowering thermostat settings, efficient appliance use, or reducing standby consumption. Complements technological efficiency measures. Reduces overall energy demand and emissions."
+    ],
+    "Compact urban form": [
+      "Dense, mixed-use land development that shortens travel distances and supports walking, cycling, and transit use. Reduces car dependency and infrastructure needs. Often linked with coordinated land-use and transport planning."
+    ],
+    "High efficiency appliances\u00a0": [
+      "Use of appliances such as refrigerators, washing machines, and lighting that consume significantly less energy than standard models. Reduces household electricity demand. Often supported by energy labeling and performance standards."
+    ],
+    "Limiting growth in floor space/sufficiency": [
+      "Reducing per-capita floor area growth through efficient spatial planning, shared spaces, or sufficiency-oriented lifestyles. Lowers construction and heating/cooling demand. Supports long-term energy and material savings."
+    ],
+    "Low-carbon building materials": [
+      "Materials with reduced embodied emissions used in building construction, such as low-carbon cement, timber, recycled steel, or bio-based materials. Decreases the climate impact of new buildings. Often combined with circular material flows."
+    ],
+    "Smart home systems (incl. smart thermostats and HVAC)\u00a0": [
+      "Digital systems that automate and optimize heating, cooling, lighting, and appliance use. Reduce household energy consumption through intelligent control and demand response. Enable integration with renewable electricity systems."
+    ],
+    "High-efficiency building envelopes and passive houses": [
+      "Buildings designed with high insulation, airtightness, and passive solar gains to minimize heating and cooling needs. Passive houses meet strict energy performance standards. Dramatically reduces operational energy use."
+    ],
+    "Heat pumps and heat recovery systems": [
+      "Electric heat pumps and ventilation systems that extract heat from air, ground, or water and recover waste heat. Deliver efficient heating and cooling while reducing fossil fuel use. Key for decarbonizing residential and commercial buildings."
+    ],
+    "\nNearly-zero energy and zero-emission buildings": [
+      "Buildings designed to consume very little energy and meet demand largely from renewable sources. Achieve very low operational emissions. Combine efficiency, on-site renewables, and advanced building design."
+    ],
+    "Citizen and renewable energy communities initiatives": [
+      "Collective groups where citizens jointly own, produce, or manage renewable energy systems. Increase local participation in the energy transition. Improve energy access, resilience, and acceptance of renewables."
+    ],
+    "District heating/cooling systems": [
+      "Centralized systems distributing heat or cooling to multiple buildings via insulated pipes. Improve efficiency by sharing generation and enabling low-carbon heat sources such as waste heat or geothermal energy. Reduce reliance on individual heating units."
+    ],
+    "Renewable electricity generation": [
+      "Producing electricity from solar, wind, hydro, geothermal, or other renewable sources. Displaces fossil fuels and lowers power sector emissions. Can be deployed at small or large scale."
+    ],
+    "Integrating renewable energy into infrastructure": [
+      "Embedding renewable generation into urban infrastructure such as rooftops, facades, transit stations, or public buildings. Increases local clean energy supply. Supports decentralization and resilience."
+    ],
+    "Smart meters for variable renewable energy (VRE) integration (including dynamic elec tariffs)\u00a0": [
+      "Digital meters that track real-time electricity use and enable dynamic pricing. Support grid flexibility and allow households to shift demand to periods of high renewable supply. Improve system stability with high VRE penetration."
+    ],
+    "Grid reinforcement and storage": [
+      "Upgrading transmission/distribution networks and adding energy storage systems to handle fluctuating renewable electricity. Prevents congestion, supports reliability, and enables higher renewable shares. Includes batteries, pumped hydro, and grid modernization."
+    ],
+    "Hydrogen and e-fuels": [
+      "Using low-carbon hydrogen or synthetic fuels produced with renewable electricity for energy, transport, or industry. Substitute fossil fuels in hard-to-decarbonize sectors. Require new infrastructure and efficient production pathways."
+    ],
+    "Adaptive behavior and norms\u00a0": [
+      "Changes in everyday practices that help households and communities adjust to climate impacts and reduce risk. Includes heat avoidance, water conservation, and preparedness behaviors. Often influenced by social norms and education."
+    ],
+    "Nature-based solutions, including blue-green infrastructure": [
+      "Using natural systems such as urban forests, wetlands, green roofs, and waterways to manage climate risks and lower emissions. Provide cooling, flood mitigation, and biodiversity benefits. Enhance urban resilience."
+    ],
+    "Albedo management": [
+      "Increasing the reflectivity of surfaces\u2014such as cool roofs, reflective pavements, or light-colored materials\u2014to reduce heat absorption. Lowers urban temperatures and cooling energy demand. Supports heat adaptation strategies."
+    ],
+    "Heat shelters and cooling spaces": [
+      "Designated indoor areas providing refuge during extreme heat events. Reduce heat-related illness and mortality. Often integrated into public buildings or community centers."
+    ],
+    "Diet shift": [
+      "Shifting towards diets with lower environmental impacts, such as plant-based or low-meat diets. Reduces agricultural emissions and land use. Influences food system sustainability."
+    ],
+    "Enabling food sharing networks through digitalisation": [
+      "Platforms and apps that connect households or businesses to share surplus food. Reduce avoidable food waste. Improve access to affordable food."
+    ],
+    "Tech advancement in food production and storage in urban scale\u00a0": [
+      "Urban technologies such as vertical farming, controlled-environment agriculture, and advanced cold storage. Improve local food production efficiency and reduce losses. Support resilient urban food systems."
+    ],
+    "Reduced food waste, food sharing\u00a0": [
+      "Practices and systems that minimize food loss along the supply chain and redistribute surplus. Reduce emissions from production and waste handling. Improve food security."
+    ],
+    "Access to food during and post hazards": [
+      "Ensuring reliable food supply and distribution during extreme events or disasters. Includes emergency logistics, storage, and supply chain continuity. Enhances resilience for vulnerable populations."
+    ],
+    "Growing food locally (urban and peri-urban agriculture)": [
+      "Producing food within or near cities through gardens, farms, or rooftops. Shortens supply chains and increases resilience to disruptions. Can reduce transport emissions and improve community wellbeing."
+    ],
+    "Urban food environments": [
+      "Design and regulation of food retail, markets, and access points in cities. Influence dietary choices and affordability. Affect nutrition, health, and food system sustainability."
+    ],
+    "Water-saving practices and norms\u00a0": [
+      "Household and community behaviors that reduce water use, such as low-flow fixtures, shorter showers, or efficient irrigation. Decrease pressure on water systems. Often supported by awareness campaigns and pricing."
+    ],
+    "Flood infrastructure: Sponge cities, dams, road elevation": [
+      "Physical measures that manage rainfall and flooding through infiltration, storage, diversion, or elevation. Sponge city designs absorb and slow runoff. Reduce urban flood risk."
+    ],
+    "Advanced control of the water supply system": [
+      "Digital tools and smart sensors that optimize water distribution, detect leaks, and manage pressure. Improve efficiency and resilience of water networks. Reduce losses and energy use."
+    ],
+    "Water-sensitive communities and community engagements": [
+      "Community programs promoting sustainable water use, stormwater awareness, and local involvement. Strengthen adaptive capacity and water stewardship. Complement technical soluti"
+    ],
+    "Droughts and water infrastructure: freshwater access and recycling": [
+      "Systems that expand water availability during droughts, including recycling, rainwater harvesting, and new supply sources. Improve reliability and resilience. Reduce dependence on scarce freshwater."
+    ],
+    "Access to safe and affordable water, sanitation and hygiene (WASH)": [
+      "Providing reliable drinking water, sanitation, and hygiene services. Reduces health risks and increases resilience to climate impacts. Essential for vulnerable and informal communities."
+    ],
+    "Waste management practices and norms\u00a0": [
+      "Household behaviors such as waste sorting, reduction, and recycling. Reduce material throughput and emissions from waste systems. Support circular economy transitions."
+    ],
+    "Waste management infrastructure": [
+      "Facilities and systems for collection, sorting, recycling, composting, and disposal. Enable efficient and sustainable waste handling. Reduce landfill emissions and material losses."
+    ],
+    "Smart and digital waste management\u00a0": [
+      "Use of sensors, routing algorithms, and digital tracking to improve waste collection and processing. Enhances efficiency, reduces costs, and supports high recycling rates. Helps optimize material flows."
+    ],
+    "Circular economy and industrial symbiosis": [
+      "Systems where materials, heat, or by-products from one process are used as inputs to another. Reduce waste and resource consumption. Support low-carbon industrial development."
+    ],
+    "Adaptive behaviours and normative practices in disasters\u00a0": [
+      "Household and community actions that improve preparedness and response during extreme events. Include evacuation behavior, safety habits, and emergency communication. Reduce losses and enhance resilience."
+    ],
+    "Risk-sensitive planning and housing to reduce overall losses\u00a0": [
+      "Urban planning and housing design that accounts for hazard exposure and risk. Includes zoning, elevation, and resilient construction. Minimizes impacts from climate-related events."
+    ],
+    "Early warning systems (monitoring and management, digital and smart systems)\u00a0": [
+      "Technologies that detect and communicate imminent hazards such as floods, storms, or heatwaves. Enable timely response and reduce harm. Include digital sensors, forecasting, and alert platforms."
+    ],
+    "Access to social protection for vulnerable and informal residents\u00a0": [
+      "Programs that provide financial support, insurance, and safety nets during climate shocks. Reduce vulnerability and help households recover. Target populations most affected by hazards."
+    ],
+    "Insurance\u00a0": [
+      "Risk-transfer mechanisms that provide financial compensation after climate-related losses. Encourage risk reduction and improve recovery capacity. Can be offered at household, community, or municipal levels."
+    ],
+    "Climate-resilient health care\u00a0": [
+      "Health systems designed to function during climate extremes, including heatwaves, floods, or storms. Ensure continuity of care and protect vulnerable populations. Combine resilient infrastructure with emergency planning."
+    ],
+    "Improved forest management, improved soil management by citizens\u00a0": [
+      "Community practices that enhance forest health and soil quality, such as restoration, erosion control, or sustainable land care. Improve carbon storage and local resilience. Strengthen ecosystem services."
+    ],
+    "Urban forestry\u00a0": [
+      "Planting and managing trees in urban areas to provide shade, cooling, and carbon storage. Reduces heat stress and improves air quality. Enhances biodiversity and public wellbeing."
+    ],
+    "Bioenergy with carbon capture and storage (BioCCS) and direct air carbon capture and storage (DACCS)": [
+      "Technologies that remove CO\u2082 from the atmosphere through bioenergy systems with carbon capture or through direct air capture machines. Provide negative emissions. Require significant energy and infrastructure."
+    ],
+    "Biochar for urban soil applications": [
+      "Applying carbon-rich biochar to urban soils to improve fertility, water retention, and carbon sequestration. Enhances soil health and reduces emissions. Supports urban agriculture and landscaping."
+    ]
+  }
+}
